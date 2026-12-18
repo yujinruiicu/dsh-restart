@@ -1,8 +1,8 @@
-# @local/dsh-restart
+<h1 align="center">dsh-restart</h1>
 
-Restart DeepSeek Harness from the message composer, from a command, or from the agent — desktop app or command-line host.
+<p align="center">Restart DeepSeek Harness from the message composer, from a command, or from the agent.<br>Desktop app and command-line host.</p>
 
-English | [中文](README.zh.md)
+<p align="center">English | <a href="README.zh.md">中文</a></p>
 
 ![The Restart DSH pill](media/preview.png)
 

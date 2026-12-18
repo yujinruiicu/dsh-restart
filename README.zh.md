@@ -1,8 +1,8 @@
-# @local/dsh-restart
+<h1 align="center">dsh-restart</h1>
 
-在消息输入框下方、命令行，或由 agent 一键重启 DeepSeek Harness——桌面应用和命令行宿主都支持。
+<p align="center">在消息输入框下方、命令行，或由 agent 一键重启 DeepSeek Harness。<br>桌面应用和命令行宿主都支持。</p>
 
-[English](README.md) | 中文
+<p align="center"><a href="README.md">English</a> | 中文</p>
 
 ![重启 DSH 按钮](media/preview.png)
 
