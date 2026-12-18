@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "重启 DSH",
+    "description": "在消息输入框下方添加「重启 DSH」按钮：一键结束当前 DeepSeek Harness 进程并重新启动。同一操作还提供 /restart-dsh 命令和 restart_dsh 工具，工具带 dryRun 选项，只报告识别到的重启方案而不真正重启。重启会中断正在进行的回答、排队的后续输入和后台任务；桌面版窗口会自动关闭再打开，命令行宿主则以后台分离进程重新拉起。关闭该插件后按钮、命令和工具一并消失。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

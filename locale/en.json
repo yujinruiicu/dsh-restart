@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Restart DSH",
+    "description": "Adds a “Restart DSH” pill under the message composer: one click ends the running DeepSeek Harness process and starts it again. The same operation is available as the /restart-dsh command and the restart_dsh agent tool, which also has a dryRun mode that reports the detected restart plan without restarting. A restart interrupts the running turn, any queued follow-ups, and background jobs; the desktop window closes and reopens by itself, while a command-line host respawns as a detached process. Turning the bundle off removes the pill, the command, and the tool.",
+    "detail": "docs/DETAIL.md"
+  }
+}

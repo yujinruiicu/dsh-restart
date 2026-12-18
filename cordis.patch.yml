@@ -1,0 +1,5 @@
+# Bundle patch: one Host row carrying the restart operation, the agent tool,
+# the /restart-dsh command, and the local HTTP route the composer button calls.
+- insert:
+    - id: dsh-restart
+      name: '@local/dsh-restart'
