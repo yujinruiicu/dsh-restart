@@ -5,6 +5,11 @@
   "type": "module",
   "license": "MIT",
   "description": "Restart DeepSeek Harness from a composer button, a /restart-dsh command, or the restart_dsh tool.",
+  "homepage": "https://github.com/yujinruiicu/dsh-restart#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yujinruiicu/dsh-restart.git"
+  },
   "keywords": ["deepseek", "dsh", "dsh-plugin", "restart"],
   "scripts": {
     "check": "node --check index.js && node --check client.js && node --check lib/relaunch.js",
