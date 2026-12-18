@@ -66,6 +66,14 @@ Progress is appended to `dsh-restart.log` in the system temp directory.
 
 ## Build and release
 
-No dependencies. `npm pack` produces `local-dsh-restart-1.0.0.tgz`. Pushing a `v*`
+No dependencies. `npm pack` produces `local-dsh-restart-1.0.1.tgz`. Pushing a `v*`
 tag runs `.github/workflows/package.yml`: it syntax-checks the JavaScript, packs
 the tarball as an artifact, and attaches it to the GitHub Release.
+
+## License
+
+[PolyForm Noncommercial License 1.0.0](LICENSE) — free for any noncommercial purpose:
+personal use, study, research, hobby projects, and use by charitable, educational,
+public research, public safety or health, environmental, and government organizations.
+Commercial use is not licensed; ask the copyright holder for permission. This is a
+source-available license, not an OSI-approved open source license.
