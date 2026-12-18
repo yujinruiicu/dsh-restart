@@ -2,6 +2,8 @@
 
 Restart DeepSeek Harness from the composer, from a command, or from the agent.
 
+![The Restart DSH pill](media/preview.png)
+
 ![The Restart DSH pill under the message composer](media/screenshot-1.png)
 
 ## Entries
