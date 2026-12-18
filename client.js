@@ -58,23 +58,24 @@ window.__ModuleLoader__.load({
       '@media (prefers-reduced-motion:reduce){.dshr-pill[data-state="busy"] .dshr-glyph{animation:none;}}',
     ].join('')
 
-    /** Circular-arrow glyph drawn in `currentColor`. */
+    /** Circular-arrow glyph drawn in `currentColor` (24-unit grid). */
     function Glyph() {
       return h(
         'svg',
-        { className: 'dshr-glyph', viewBox: '0 0 16 16', 'aria-hidden': true, focusable: false },
+        { className: 'dshr-glyph', viewBox: '0 0 24 24', 'aria-hidden': true, focusable: false },
         h('path', {
-          d: 'M13.4 8a5.4 5.4 0 1 1-1.9-4.1',
+          d: 'M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8',
           fill: 'none',
           stroke: 'currentColor',
-          strokeWidth: 1.8,
+          strokeWidth: 2.4,
           strokeLinecap: 'round',
+          strokeLinejoin: 'round',
         }),
         h('path', {
-          d: 'M11.1 1.9v3.2h3.2',
+          d: 'M21 3v5h-5',
           fill: 'none',
           stroke: 'currentColor',
-          strokeWidth: 1.8,
+          strokeWidth: 2.4,
           strokeLinecap: 'round',
           strokeLinejoin: 'round',
         }),
