@@ -1,9 +1,9 @@
 {
   "name": "@local/dsh-restart",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
-  "license": "PolyForm-Noncommercial-1.0.0",
+  "license": "MIT",
   "description": "Restart DeepSeek Harness from a composer button, a /restart-dsh command, or the restart_dsh tool.",
   "homepage": "https://github.com/yujinruiicu/dsh-restart#readme",
   "repository": {

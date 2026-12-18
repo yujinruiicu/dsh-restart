@@ -58,8 +58,4 @@
 
 ## 构建与发布
 
-零依赖。`npm pack` 产出 `local-dsh-restart-1.0.1.tgz`。推 `v*` tag 会触发 `.github/workflows/package.yml`：检查 JS 语法、打包 tarball 作为 artifact，并挂到 GitHub Release 上。
-
-## 协议
-
-[PolyForm Noncommercial License 1.0.0](LICENSE)（PolyForm 非商业许可 1.0.0）——任何非商业用途免费：个人使用、学习、研究、爱好项目，以及慈善组织、教育机构、公共研究机构、公共安全或卫生组织、环保组织和政府机构的使用。商业用途不在许可范围内，需要另行取得版权持有人的许可。这是源码可见许可，不是 OSI 认可的开源协议。
+零依赖。`npm pack` 产出 `local-dsh-restart-1.0.0.tgz`。推 `v*` tag 会触发 `.github/workflows/package.yml`：检查 JS 语法、打包 tarball 作为 artifact，并挂到 GitHub Release 上。
