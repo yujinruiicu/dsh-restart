@@ -10,6 +10,8 @@
 
 ## Install
 
+Requires DSH 0.2.3 or newer (`engines.dsh`): the two HTTP routes rely on DSH's own route admission.
+
 ### Ask an AI to install
 
 Send this to the agent that operates your local DSH:
@@ -38,8 +40,10 @@ Publishing your own copy: set `"private": false` and publish under a scope you o
 | `restart_dsh` | Agent tool with the same effect, plus `dryRun` and `delaySeconds`. |
 
 `GET /dsh-restart/status` reports how a restart would be performed in this host;
-`POST /dsh-restart/run` is what the pill calls. The route accepts same-origin
-requests only.
+`POST /dsh-restart/run` is what the pill calls. Both routes are registered with
+`auth: 'required'`, so DSH's own route admission — the `connection` host/origin checks
+and credential verification — decides who reaches them; a request without a live
+Peer is refused before the handler runs. A same-origin check stays as a second guard.
 
 ## How a restart happens
 

@@ -10,6 +10,8 @@
 
 ## 安装
 
+需要 DSH 0.2.3 或更新版本（`engines.dsh`）：两条 HTTP 路由依赖 DSH 自己的路由准入。
+
 ### 让 AI 安装
 
 把下面这句话发给正在操作本机 DSH 的 agent：
@@ -36,7 +38,7 @@
 | `/restart-dsh` | 效果相同的命令。 |
 | `restart_dsh` | 效果相同的 agent 工具，另带 `dryRun` 和 `delaySeconds`。 |
 
-`GET /dsh-restart/status` 报告当前宿主会怎么重启；`POST /dsh-restart/run` 是按钮调用的接口，只接受同源请求。
+`GET /dsh-restart/status` 报告当前宿主会怎么重启；`POST /dsh-restart/run` 是按钮调用的接口。两条路由都以 `auth: 'required'` 注册，由 DSH 自己的路由准入（`connection` 的 Host/Origin 检查与凭据校验）决定放行；没有有效 Peer 的请求会在进入处理函数前被拒绝。同源检查保留作第二道防线。
 
 ## 重启是怎么做的
 

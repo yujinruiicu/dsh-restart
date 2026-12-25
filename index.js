@@ -30,7 +30,7 @@ const MAX_DELAY_MS = 30000
 /** Body cap for the run request; the body carries flags only. */
 const MAX_BODY_BYTES = 8192
 /** Reported by the status route so a reloaded Host module is recognizable. */
-const REVISION = '2026-12-04.2'
+const REVISION = '2026-12-25.1'
 
 /** Cordis plugin name. */
 export const name = 'dsh-restart'
@@ -269,6 +269,10 @@ export function apply(ctx) {
     () => ctx.webServer.register({
       kind: 'exact',
       path: RUN_PATH,
+      // DSH route admission (0.2.3+): the host decides who may reach this route.
+      // A request without a live Peer is refused before the handler runs, and
+      // the host/origin checks and credential verification are the host's own.
+      auth: 'required',
       handler: async (request, response) => {
         if (request.method !== 'POST') {
           response.writeHead(405, { allow: 'POST', 'content-length': 0 })
@@ -291,6 +295,8 @@ export function apply(ctx) {
     () => ctx.webServer.register({
       kind: 'exact',
       path: STATUS_PATH,
+      // Same admission as the run route: a live Peer from the DSH connection service.
+      auth: 'required',
       handler: (request, response) => {
         if (request.method !== 'GET' && request.method !== 'HEAD') {
           response.writeHead(405, { allow: 'GET, HEAD', 'content-length': 0 })

@@ -1,9 +1,12 @@
 {
   "name": "@local/dsh-restart",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.3"
+  },
   "description": "Restart DeepSeek Harness from a composer button, a /restart-dsh command, or the restart_dsh tool.",
   "homepage": "https://github.com/yujinruiicu/dsh-restart#readme",
   "repository": {
